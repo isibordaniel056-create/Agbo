@@ -1,0 +1,2249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Danithegrapher | Photography, Videography &amp; Creative Content Services</title>
+
+<meta name="description" content="Explore Danithegrapher's mobile photography, videography, professional editing and monthly content creation services." />
+<meta name="theme-color" content="#050505" />
+<meta name="author" content="Danithegrapher" />
+
+<!-- Social preview -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Danithegrapher | Photography, Videography &amp; Creative Content Services" />
+<meta property="og:description" content="Explore Danithegrapher's mobile photography, videography, professional editing and monthly content creation services." />
+<meta property="og:site_name" content="Danithegrapher" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Danithegrapher | Photography, Videography &amp; Creative Content Services" />
+<meta name="twitter:description" content="Capture • Create • Edit • Elevate. Premium mobile photography, videography, editing and content production." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   1. TOKENS
+   ============================================================ */
+:root{
+  --black:#050505;
+  --charcoal:#111111;
+  --graphite:#191919;
+  --gold:#D6B879;
+  --gold-soft:#E7D3A0;
+  --gold-bright:#F3E4BE;
+  --ivory:#F5F1E8;
+  --grey:#9C9A95;
+  --grey-dim:#7A7873;
+
+  --line:rgba(214,184,121,.18);
+  --line-strong:rgba(214,184,121,.38);
+
+  --glass:linear-gradient(158deg,rgba(255,255,255,.075),rgba(255,255,255,.018) 45%,rgba(255,255,255,.045));
+  --glass-solid:linear-gradient(158deg,rgba(25,25,25,.92),rgba(11,11,11,.96));
+
+  --shadow-card:inset 0 1px 0 rgba(255,255,255,.09),inset 0 -1px 0 rgba(255,255,255,.03),0 26px 60px rgba(0,0,0,.5);
+  --shadow-card-hover:inset 0 1px 0 rgba(255,255,255,.13),0 34px 80px rgba(0,0,0,.62),0 0 50px rgba(214,184,121,.08);
+
+  --radius:22px;
+  --radius-sm:14px;
+  --maxw:1180px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+
+/* ============================================================
+   2. BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:104px;
+  -webkit-text-size-adjust:100%;
+}
+body{
+  margin:0;
+  background:var(--black);
+  color:var(--ivory);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  font-weight:400;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+h1,h2,h3,h4{
+  font-family:'Playfair Display',Georgia,'Times New Roman',serif;
+  font-weight:600;
+  line-height:1.12;
+  margin:0;
+  letter-spacing:.01em;
+}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{
+  outline:2px solid var(--gold);
+  outline-offset:3px;
+  border-radius:6px;
+}
+
+/* ============================================================
+   3. CINEMATIC BACKGROUND + LIGHTING
+   ============================================================ */
+.bg{
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  overflow:hidden;
+  background:
+    radial-gradient(1200px 800px at 50% -12%,rgba(214,184,121,.11),transparent 62%),
+    radial-gradient(900px 700px at 108% 18%,rgba(214,184,121,.06),transparent 58%),
+    radial-gradient(900px 900px at -8% 78%,rgba(214,184,121,.05),transparent 62%),
+    linear-gradient(180deg,#050505 0%,#080808 42%,#050505 100%);
+}
+.glow{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(100px);
+  pointer-events:none;
+  will-change:transform;
+}
+.glow-a{
+  width:640px;height:640px;
+  top:-190px;left:50%;
+  margin-left:-320px;
+  background:radial-gradient(circle,rgba(214,184,121,.24),transparent 70%);
+  animation:drift1 24s ease-in-out infinite;
+}
+.glow-b{
+  width:520px;height:520px;
+  top:38%;right:-180px;
+  background:radial-gradient(circle,rgba(231,211,160,.14),transparent 70%);
+  animation:drift2 30s ease-in-out infinite;
+}
+.glow-c{
+  width:560px;height:560px;
+  bottom:-200px;left:-160px;
+  background:radial-gradient(circle,rgba(214,184,121,.13),transparent 70%);
+  animation:drift3 34s ease-in-out infinite;
+}
+@keyframes drift1{
+  0%,100%{transform:translate(0,0) scale(1)}
+  50%{transform:translate(0,60px) scale(1.09)}
+}
+@keyframes drift2{
+  0%,100%{transform:translate(0,0) scale(1)}
+  50%{transform:translate(-70px,-50px) scale(1.12)}
+}
+@keyframes drift3{
+  0%,100%{transform:translate(0,0) scale(1)}
+  50%{transform:translate(60px,-40px) scale(1.07)}
+}
+.grain{
+  position:absolute;
+  inset:-50%;
+  opacity:.032;
+  pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   4. LAYOUT HELPERS
+   ============================================================ */
+.wrap{
+  width:min(100% - 40px,var(--maxw));
+  margin-inline:auto;
+}
+.section{
+  padding:clamp(76px,9vw,132px) 0;
+  position:relative;
+}
+.section-head{
+  margin-bottom:clamp(34px,4vw,54px);
+  max-width:760px;
+}
+.section-head.center{
+  margin-inline:auto;
+  text-align:center;
+}
+.eyebrow{
+  font-size:.7rem;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+  margin-bottom:14px;
+}
+.section-title{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);
+  margin-bottom:16px;
+  color:var(--ivory);
+}
+.section-sub{
+  color:var(--grey);
+  font-size:clamp(.94rem,1.5vw,1.02rem);
+  font-weight:300;
+  line-height:1.8;
+  max-width:640px;
+}
+.section-head.center .section-sub{
+  margin-inline:auto;
+}
+
+/* Gold gradient text */
+.gold-text{
+  background:linear-gradient(128deg,#E7D3A0 0%,#D6B879 32%,#F3E4BE 56%,#D6B879 78%,#E7D3A0 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:#D6B879;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ============================================================
+   5. SCROLL REVEAL
+   ============================================================ */
+.reveal{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease);
+}
+.reveal.in{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ============================================================
+   6. NAVIGATION
+   ============================================================ */
+.nav-wrap{
+  position:fixed;
+  top:16px;left:0;right:0;
+  z-index:100;
+  padding:0 16px;
+  display:flex;
+  justify-content:center;
+  pointer-events:none;
+}
+.nav{
+  position:relative;
+  pointer-events:auto;
+  width:min(100%,1120px);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding:9px 12px 9px 22px;
+  border-radius:999px;
+  background:linear-gradient(150deg,rgba(255,255,255,.085),rgba(255,255,255,.022) 55%,rgba(255,255,255,.05));
+  border:1px solid var(--line);
+  backdrop-filter:blur(24px) saturate(150%);
+  -webkit-backdrop-filter:blur(24px) saturate(150%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.11),
+    0 20px 50px rgba(0,0,0,.55),
+    0 0 60px rgba(214,184,121,.05);
+}
+.nav::after{
+  content:'';
+  position:absolute;
+  top:0;left:12%;right:12%;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(231,211,160,.65),transparent);
+  pointer-events:none;
+}
+.nav-brand{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:.9rem;
+  letter-spacing:.16em;
+  font-weight:600;
+  white-space:nowrap;
+  color:var(--gold-soft);
+  transition:opacity .3s;
+}
+.nav-brand:hover{opacity:.75}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:2px;
+}
+.nav-link{
+  display:block;
+  padding:.5rem .68rem;
+  border-radius:999px;
+  font-size:.68rem;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  font-weight:500;
+  color:#B4B1AB;
+  white-space:nowrap;
+  transition:color .3s ease,background .3s ease,box-shadow .3s ease;
+}
+.nav-link:hover{
+  color:var(--gold-soft);
+  background:rgba(214,184,121,.08);
+}
+.nav-link.active{
+  color:var(--gold);
+  background:rgba(214,184,121,.11);
+  box-shadow:inset 0 0 0 1px rgba(214,184,121,.24);
+}
+
+.nav-toggle{
+  display:none;
+  position:relative;
+  width:44px;height:44px;
+  flex:0 0 44px;
+  border-radius:14px;
+  background:rgba(255,255,255,.055);
+  border:1px solid var(--line);
+  cursor:pointer;
+  transition:background .3s,border-color .3s;
+}
+.nav-toggle:hover{background:rgba(214,184,121,.10);border-color:var(--line-strong)}
+.nav-toggle span{
+  position:absolute;
+  left:50%;
+  width:19px;height:1.6px;
+  background:var(--gold-soft);
+  border-radius:2px;
+  transform:translateX(-50%);
+  transition:top .3s var(--ease),transform .3s var(--ease),opacity .25s ease;
+}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){top:21px;transform:translateX(-50%) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){top:21px;transform:translateX(-50%) rotate(-45deg)}
+
+/* ============================================================
+   7. HERO
+   ============================================================ */
+.hero{
+  position:relative;
+  min-height:100svh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:140px 20px 100px;
+  text-align:center;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';
+  position:absolute;
+  top:0;left:50%;
+  transform:translateX(-50%);
+  width:min(900px,120%);
+  height:520px;
+  background:radial-gradient(ellipse at 50% 0%,rgba(214,184,121,.16),transparent 68%);
+  pointer-events:none;
+  animation:heroPulse 9s ease-in-out infinite;
+}
+@keyframes heroPulse{
+  0%,100%{opacity:.75;transform:translateX(-50%) scale(1)}
+  50%{opacity:1;transform:translateX(-50%) scale(1.08)}
+}
+.hero-inner{
+  position:relative;
+  z-index:2;
+  max-width:900px;
+  margin-inline:auto;
+}
+.hero-el{
+  opacity:0;
+  animation:rise .95s var(--ease) forwards;
+  animation-delay:var(--d,0s);
+}
+@keyframes rise{
+  from{opacity:0;transform:translateY(26px);filter:blur(7px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+
+.hero-brand{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  margin-bottom:26px;
+}
+.hero-brand .line{
+  height:1px;
+  width:clamp(28px,7vw,70px);
+  background:linear-gradient(90deg,transparent,rgba(214,184,121,.65));
+}
+.hero-brand .line:last-child{
+  background:linear-gradient(90deg,rgba(214,184,121,.65),transparent);
+}
+.brand-text{
+  font-size:.7rem;
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+  white-space:nowrap;
+}
+
+.hero-title{
+  font-size:clamp(1.95rem,6.6vw,4.7rem);
+  line-height:1.06;
+  letter-spacing:.015em;
+  margin-bottom:22px;
+}
+.hero-title .t1{
+  display:block;
+  color:var(--ivory);
+  font-weight:500;
+}
+.hero-title .t2{
+  display:block;
+  font-weight:700;
+  font-style:italic;
+  letter-spacing:.03em;
+}
+
+.hero-tagline{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  font-size:clamp(.66rem,1.8vw,.82rem);
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--gold-soft);
+  font-weight:500;
+  margin-bottom:30px;
+}
+.hero-tagline .dot{
+  color:rgba(214,184,121,.55);
+  font-size:.7em;
+}
+
+.hero-intro{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1rem,2.4vw,1.35rem);
+  font-style:italic;
+  color:var(--ivory);
+  opacity:.92;
+  margin-bottom:16px;
+}
+.hero-support{
+  color:var(--grey);
+  font-size:clamp(.9rem,1.6vw,1rem);
+  font-weight:300;
+  line-height:1.85;
+  max-width:600px;
+  margin:0 auto 38px;
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  justify-content:center;
+}
+
+/* Scroll cue */
+.scroll-cue{
+  position:absolute;
+  bottom:26px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+  opacity:0;
+  animation:rise 1s var(--ease) 1.5s forwards;
+  z-index:2;
+}
+.scroll-cue span{
+  font-size:.58rem;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:var(--grey-dim);
+}
+.scroll-cue .bar{
+  width:1px;
+  height:42px;
+  background:linear-gradient(180deg,rgba(214,184,121,.7),transparent);
+  animation:cueSlide 2.4s ease-in-out infinite;
+}
+@keyframes cueSlide{
+  0%,100%{opacity:.25;transform:scaleY(.6);transform-origin:top}
+  50%{opacity:1;transform:scaleY(1);transform-origin:top}
+}
+
+/* ============================================================
+   8. BUTTONS
+   ============================================================ */
+.btn{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  padding:.92rem 1.7rem;
+  border-radius:999px;
+  font-size:.74rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  cursor:pointer;
+  border:1px solid transparent;
+  overflow:hidden;
+  white-space:nowrap;
+  transition:transform .35s var(--ease),box-shadow .35s ease,background .35s ease,border-color .35s ease,color .35s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.55) 50%,transparent 66%);
+  transform:translateX(-130%);
+  transition:transform .85s var(--ease);
+  pointer-events:none;
+}
+.btn:hover::after{transform:translateX(130%)}
+.btn:active{transform:scale(.975)}
+
+.btn-gold{
+  background:linear-gradient(135deg,#F0DEB4 0%,#D6B879 45%,#C6A468 100%);
+  color:#0A0A0A;
+  box-shadow:0 12px 34px rgba(214,184,121,.26),inset 0 1px 0 rgba(255,255,255,.45);
+}
+.btn-gold:hover{
+  transform:translateY(-3px);
+  box-shadow:0 20px 48px rgba(214,184,121,.36),inset 0 1px 0 rgba(255,255,255,.55);
+}
+
+.btn-glass{
+  background:linear-gradient(150deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  border-color:var(--line);
+  color:var(--gold-soft);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 12px 30px rgba(0,0,0,.4);
+}
+.btn-glass:hover{
+  transform:translateY(-3px);
+  border-color:var(--line-strong);
+  color:var(--gold-bright);
+  background:linear-gradient(150deg,rgba(214,184,121,.16),rgba(214,184,121,.05));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 42px rgba(0,0,0,.5),0 0 40px rgba(214,184,121,.10);
+}
+.btn-lg{
+  padding:1.12rem 2.3rem;
+  font-size:.8rem;
+  letter-spacing:.16em;
+}
+
+/* ============================================================
+   9. SERVICE CARDS
+   ============================================================ */
+.grid{
+  display:grid;
+  gap:22px;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));
+}
+.grid-3{
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+  align-items:stretch;
+}
+
+.card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  padding:26px 24px 24px;
+  border-radius:var(--radius);
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(22px) saturate(135%);
+  -webkit-backdrop-filter:blur(22px) saturate(135%);
+  box-shadow:var(--shadow-card);
+  overflow:hidden;
+  transition:opacity .8s var(--ease),transform .5s var(--ease),box-shadow .5s ease,border-color .5s ease;
+}
+.card::before{
+  content:'';
+  position:absolute;
+  top:0;left:8%;right:8%;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(231,211,160,.6),transparent);
+  opacity:.55;
+  pointer-events:none;
+}
+.card::after{
+  content:'';
+  position:absolute;
+  top:-40%;left:-20%;
+  width:70%;height:180%;
+  background:radial-gradient(circle,rgba(214,184,121,.10),transparent 65%);
+  opacity:0;
+  transition:opacity .6s ease;
+  pointer-events:none;
+}
+.card:hover{
+  transform:translateY(-6px);
+  border-color:var(--line-strong);
+  box-shadow:var(--shadow-card-hover);
+}
+.card:hover::after{opacity:1}
+
+.card.featured{
+  border-color:rgba(214,184,121,.42);
+  background:linear-gradient(158deg,rgba(214,184,121,.10),rgba(255,255,255,.02) 48%,rgba(214,184,121,.055));
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.14),
+    0 0 0 1px rgba(214,184,121,.14),
+    0 30px 80px rgba(0,0,0,.6),
+    0 0 70px rgba(214,184,121,.10);
+}
+
+.card-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:6px;
+}
+.card-title{
+  font-size:1.02rem;
+  letter-spacing:.055em;
+  text-transform:uppercase;
+  font-weight:600;
+  color:var(--ivory);
+  line-height:1.45;
+  flex:1;
+}
+.copy-btn{
+  flex:0 0 32px;
+  width:32px;height:32px;
+  display:grid;
+  place-items:center;
+  border-radius:10px;
+  border:1px solid rgba(214,184,121,.16);
+  background:rgba(255,255,255,.035);
+  color:var(--grey-dim);
+  cursor:pointer;
+  transition:color .3s,border-color .3s,background .3s,transform .3s;
+}
+.copy-btn:hover{
+  color:var(--gold);
+  border-color:var(--line-strong);
+  background:rgba(214,184,121,.10);
+  transform:translateY(-1px);
+}
+.copy-btn svg{width:14px;height:14px}
+
+.price{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1.55rem,3.4vw,2rem);
+  font-weight:700;
+  letter-spacing:.005em;
+  line-height:1.2;
+  margin:6px 0 14px;
+}
+
+.card-desc{
+  color:var(--grey);
+  font-size:.88rem;
+  font-weight:300;
+  line-height:1.8;
+  margin-bottom:16px;
+}
+
+.chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-bottom:18px;
+}
+.chip{
+  display:inline-block;
+  padding:.34rem .68rem;
+  border-radius:999px;
+  font-size:.68rem;
+  letter-spacing:.02em;
+  color:#C9C6C0;
+  background:rgba(255,255,255,.045);
+  border:1px solid rgba(255,255,255,.075);
+  line-height:1.5;
+}
+.chip-more{
+  color:var(--gold);
+  background:rgba(214,184,121,.10);
+  border-color:rgba(214,184,121,.24);
+  font-weight:600;
+}
+
+/* Expandable details */
+.details{
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transition:max-height .55s var(--ease),opacity .4s ease;
+}
+.details.open{opacity:1}
+.details-inner{
+  padding:16px 0 4px;
+  border-top:1px solid rgba(214,184,121,.14);
+}
+.details-label{
+  font-size:.62rem;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+  margin-bottom:14px;
+}
+.deliverables li{
+  position:relative;
+  padding-left:20px;
+  font-size:.85rem;
+  font-weight:300;
+  color:#BFBCB6;
+  line-height:1.75;
+  margin-bottom:9px;
+}
+.deliverables li:last-child{margin-bottom:0}
+.deliverables li::before{
+  content:'';
+  position:absolute;
+  left:2px;
+  top:.66em;
+  width:6px;height:6px;
+  background:var(--gold);
+  transform:rotate(45deg);
+  border-radius:1px;
+  box-shadow:0 0 8px rgba(214,184,121,.5);
+}
+
+.card-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:auto;
+  padding-top:18px;
+}
+.card-actions .btn{
+  flex:1 1 auto;
+  padding:.78rem 1.1rem;
+  font-size:.66rem;
+  letter-spacing:.1em;
+}
+
+/* Section note */
+.section-note{
+  margin-top:26px;
+  padding:20px 24px;
+  border-radius:var(--radius-sm);
+  background:linear-gradient(150deg,rgba(214,184,121,.09),rgba(255,255,255,.02));
+  border:1px solid rgba(214,184,121,.22);
+  border-left:3px solid var(--gold);
+  color:#CFCBC4;
+  font-size:.86rem;
+  font-weight:300;
+  line-height:1.8;
+}
+.section-note strong{
+  color:var(--gold-soft);
+  font-weight:600;
+}
+
+/* ============================================================
+   10. ADDITIONAL SERVICES
+   ============================================================ */
+.add-grid{
+  display:grid;
+  gap:16px;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+}
+.add-item{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  padding:20px 22px;
+  border-radius:var(--radius-sm);
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(18px) saturate(130%);
+  -webkit-backdrop-filter:blur(18px) saturate(130%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 18px 44px rgba(0,0,0,.42);
+  transition:transform .45s var(--ease),border-color .45s ease,box-shadow .45s ease;
+}
+.add-item:hover{
+  transform:translateY(-4px);
+  border-color:var(--line-strong);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 24px 54px rgba(0,0,0,.55),0 0 40px rgba(214,184,121,.08);
+}
+.add-dot{
+  flex:0 0 30px;
+  width:30px;height:30px;
+  display:grid;
+  place-items:center;
+  border-radius:9px;
+  background:rgba(214,184,121,.10);
+  border:1px solid rgba(214,184,121,.22);
+  color:var(--gold);
+}
+.add-dot svg{width:14px;height:14px}
+.add-body{flex:1;min-width:0}
+.add-name{
+  font-size:.9rem;
+  font-weight:500;
+  color:var(--ivory);
+  line-height:1.55;
+  margin-bottom:5px;
+}
+.add-value{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:.98rem;
+  font-weight:600;
+  color:var(--gold);
+  letter-spacing:.01em;
+}
+
+/* ============================================================
+   11. BEFORE YOU BOOK
+   ============================================================ */
+.terms-grid{
+  display:grid;
+  gap:16px;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));
+}
+.term{
+  position:relative;
+  display:flex;
+  gap:16px;
+  padding:22px 22px 22px 20px;
+  border-radius:var(--radius-sm);
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(18px) saturate(130%);
+  -webkit-backdrop-filter:blur(18px) saturate(130%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 18px 44px rgba(0,0,0,.42);
+  transition:transform .45s var(--ease),border-color .45s ease,box-shadow .45s ease;
+}
+.term:hover{
+  transform:translateY(-4px);
+  border-color:var(--line-strong);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 24px 54px rgba(0,0,0,.55),0 0 40px rgba(214,184,121,.08);
+}
+.term-num{
+  flex:0 0 auto;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.05rem;
+  font-weight:700;
+  color:var(--gold);
+  line-height:1.4;
+  min-width:26px;
+  letter-spacing:.02em;
+}
+.term-text{
+  font-size:.87rem;
+  font-weight:300;
+  color:#C6C3BD;
+  line-height:1.8;
+}
+
+/* ============================================================
+   12. CONTACT
+   ============================================================ */
+.contact-grid{
+  display:grid;
+  gap:20px;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
+  margin-bottom:44px;
+}
+.social-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:6px;
+  padding:30px 26px;
+  border-radius:var(--radius);
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(22px) saturate(135%);
+  -webkit-backdrop-filter:blur(22px) saturate(135%);
+  box-shadow:var(--shadow-card);
+  overflow:hidden;
+  transition:transform .5s var(--ease),border-color .5s ease,box-shadow .5s ease;
+}
+.social-card::before{
+  content:'';
+  position:absolute;
+  top:0;left:10%;right:10%;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(231,211,160,.6),transparent);
+  opacity:.5;
+}
+.social-card:hover{
+  transform:translateY(-7px);
+  border-color:var(--line-strong);
+  box-shadow:var(--shadow-card-hover);
+}
+.social-icon{
+  display:grid;
+  place-items:center;
+  width:54px;height:54px;
+  border-radius:16px;
+  background:linear-gradient(150deg,rgba(214,184,121,.18),rgba(214,184,121,.05));
+  border:1px solid rgba(214,184,121,.28);
+  color:var(--gold-soft);
+  margin-bottom:12px;
+  transition:color .4s,background .4s,transform .4s;
+}
+.social-card:hover .social-icon{
+  color:var(--gold-bright);
+  background:linear-gradient(150deg,rgba(214,184,121,.28),rgba(214,184,121,.09));
+  transform:scale(1.05);
+}
+.social-icon svg{width:26px;height:26px}
+.social-name{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.18rem;
+  font-weight:600;
+  color:var(--ivory);
+}
+.social-handle{
+  font-size:.85rem;
+  color:var(--grey);
+  font-weight:300;
+  letter-spacing:.03em;
+}
+.social-cta{
+  margin-top:12px;
+  font-size:.66rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  font-weight:600;
+  color:var(--gold);
+  transition:letter-spacing .4s ease;
+}
+.social-card:hover .social-cta{letter-spacing:.2em}
+
+.contact-cta{
+  display:flex;
+  justify-content:center;
+}
+
+/* ============================================================
+   13. FOOTER
+   ============================================================ */
+.footer{
+  position:relative;
+  padding:clamp(56px,7vw,84px) 0 36px;
+  border-top:1px solid rgba(214,184,121,.12);
+  background:linear-gradient(180deg,rgba(255,255,255,.015),transparent);
+  text-align:center;
+}
+.footer-brand{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(1.4rem,4vw,2rem);
+  font-weight:600;
+  letter-spacing:.14em;
+  margin-bottom:12px;
+}
+.footer-tag{
+  font-size:.64rem;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:500;
+  margin-bottom:26px;
+}
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:28px;
+}
+.footer-link{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:.68rem 1.25rem;
+  border-radius:999px;
+  font-size:.7rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  font-weight:500;
+  color:#BEBAB4;
+  background:rgba(255,255,255,.035);
+  border:1px solid var(--line);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  transition:color .35s,border-color .35s,background .35s,transform .35s var(--ease);
+}
+.footer-link svg{width:15px;height:15px;flex:0 0 15px}
+.footer-link:hover{
+  color:var(--gold-bright);
+  border-color:var(--line-strong);
+  background:rgba(214,184,121,.11);
+  transform:translateY(-2px);
+}
+.footer-statement{
+  max-width:520px;
+  margin:0 auto 26px;
+  color:var(--grey);
+  font-size:.88rem;
+  font-weight:300;
+  font-style:italic;
+  font-family:'Playfair Display',Georgia,serif;
+  line-height:1.8;
+}
+.footer-divider{
+  width:70px;height:1px;
+  margin:0 auto 22px;
+  background:linear-gradient(90deg,transparent,rgba(214,184,121,.6),transparent);
+}
+.footer-copy{
+  font-size:.74rem;
+  letter-spacing:.06em;
+  color:var(--grey-dim);
+  font-weight:300;
+}
+
+/* ============================================================
+   14. FLOATING BUTTONS + TOAST
+   ============================================================ */
+.fab{
+  position:fixed;
+  right:20px;
+  z-index:90;
+  width:52px;height:52px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  cursor:pointer;
+  border:1px solid var(--line);
+  background:linear-gradient(150deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 34px rgba(0,0,0,.55);
+  color:var(--gold-soft);
+  transition:transform .4s var(--ease),opacity .4s ease,color .35s,border-color .35s,box-shadow .35s;
+}
+.fab:hover{
+  transform:translateY(-4px);
+  color:var(--gold-bright);
+  border-color:var(--line-strong);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 20px 44px rgba(0,0,0,.6),0 0 42px rgba(214,184,121,.14);
+}
+.fab svg{width:22px;height:22px}
+
+.fab-wa{bottom:20px}
+.fab-top{
+  bottom:84px;
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(12px);
+}
+.fab-top.show{
+  opacity:1;
+  pointer-events:auto;
+  transform:translateY(0);
+}
+.fab-top:hover{transform:translateY(-4px)}
+
+.toast{
+  position:fixed;
+  left:50%;
+  bottom:26px;
+  transform:translate(-50%,26px);
+  z-index:200;
+  padding:.82rem 1.5rem;
+  border-radius:999px;
+  font-size:.76rem;
+  letter-spacing:.05em;
+  color:var(--gold-bright);
+  background:var(--glass-solid);
+  border:1px solid var(--line-strong);
+  backdrop-filter:blur(22px);
+  -webkit-backdrop-filter:blur(22px);
+  box-shadow:0 20px 50px rgba(0,0,0,.7),0 0 44px rgba(214,184,121,.10);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .35s ease,transform .45s var(--ease);
+  max-width:calc(100vw - 40px);
+  text-align:center;
+}
+.toast.show{
+  opacity:1;
+  transform:translate(-50%,0);
+}
+
+/* ============================================================
+   15. RESPONSIVE
+   ============================================================ */
+@media (max-width:1080px){
+  .nav{
+    padding:9px 12px 9px 18px;
+  }
+  .nav-links{
+    position:absolute;
+    top:calc(100% + 12px);
+    left:0;right:0;
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px;
+    padding:10px;
+    border-radius:22px;
+    background:var(--glass-solid);
+    border:1px solid var(--line);
+    backdrop-filter:blur(26px) saturate(150%);
+    -webkit-backdrop-filter:blur(26px) saturate(150%);
+    box-shadow:0 32px 80px rgba(0,0,0,.72),0 0 60px rgba(214,184,121,.06);
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(-12px) scale(.98);
+    transform-origin:top center;
+    transition:opacity .34s var(--ease),transform .38s var(--ease),visibility .38s;
+    max-height:calc(100svh - 130px);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+  .nav-links.open{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0) scale(1);
+  }
+  .nav-links .nav-link{
+    padding:.85rem 1rem;
+    font-size:.82rem;
+    letter-spacing:.14em;
+    border-radius:14px;
+  }
+  .nav-toggle{display:block}
+}
+
+@media (max-width:640px){
+  .wrap{width:min(100% - 32px,var(--maxw))}
+  .hero{padding:120px 18px 90px}
+  .hero-brand{gap:10px;margin-bottom:20px}
+  .brand-text{font-size:.62rem;letter-spacing:.28em}
+  .hero-tagline{letter-spacing:.2em;gap:.4rem}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{width:100%}
+  .card{padding:22px 20px 20px}
+  .card-actions{flex-direction:column}
+  .card-actions .btn{width:100%}
+  .social-card{padding:24px 22px}
+  .contact-cta .btn{width:100%}
+  .fab{width:48px;height:48px;right:14px}
+  .fab-wa{bottom:16px}
+  .fab-top{bottom:74px}
+  .toast{bottom:80px}
+  .nav-brand{font-size:.78rem;letter-spacing:.12em}
+}
+
+@media (max-width:380px){
+  .hero-title{font-size:1.72rem}
+  .price{font-size:1.45rem}
+}
+
+/* ============================================================
+   16. REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+  .hero-el,.scroll-cue{opacity:1 !important;animation:none !important;filter:none !important;transform:none !important}
+  .reveal{opacity:1 !important;transform:none !important}
+  .glow{animation:none !important}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ============ BACKGROUND ============ -->
+<div class="bg" aria-hidden="true">
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+  <div class="glow glow-c"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<div class="nav-wrap">
+  <nav class="nav" aria-label="Primary navigation">
+    <a class="nav-brand" href="#home">DANITHEGRAPHER</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a class="nav-link" href="#home">Home</a></li>
+      <li><a class="nav-link" href="#photography">Photography</a></li>
+      <li><a class="nav-link" href="#videography">Videography</a></li>
+      <li><a class="nav-link" href="#photo-editing">Photo Editing</a></li>
+      <li><a class="nav-link" href="#video-editing">Video Editing</a></li>
+      <li><a class="nav-link" href="#monthly-packages">Monthly Packages</a></li>
+      <li><a class="nav-link" href="#additional-services">Additional Services</a></li>
+      <li><a class="nav-link" href="#booking">Booking</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" type="button"
+            aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+
+      <div class="hero-brand hero-el" style="--d:.10s">
+        <span class="line" aria-hidden="true"></span>
+        <span class="brand-text">DANITHEGRAPHER</span>
+        <span class="line" aria-hidden="true"></span>
+      </div>
+
+      <h1 class="hero-title hero-el" style="--d:.26s">
+        <span class="t1">DANITHEGRAPHER</span>
+        <span class="t2 gold-text">PRICE LIST</span>
+      </h1>
+
+      <p class="hero-tagline hero-el" style="--d:.44s">
+        <span>Capture</span><span class="dot" aria-hidden="true">•</span>
+        <span>Create</span><span class="dot" aria-hidden="true">•</span>
+        <span>Edit</span><span class="dot" aria-hidden="true">•</span>
+        <span>Elevate</span>
+      </p>
+
+      <p class="hero-intro hero-el" style="--d:.58s">
+        Creative visuals. Cinematic storytelling. Professional execution.
+      </p>
+
+      <p class="hero-support hero-el" style="--d:.70s">
+        Explore our photography, videography, editing and content creation services.
+        Discover the right creative solution for your vision.
+      </p>
+
+      <div class="hero-actions hero-el" style="--d:.84s">
+        <a class="btn btn-gold" href="#photography">Explore Services</a>
+        <a class="btn btn-glass"
+           href="https://wa.me/2348023354870?text=Hello%20Danithegrapher!%20I%20visited%20your%20website%20and%20I%27m%20interested%20in%20booking%20one%20of%20your%20services.%20Kindly%20share%20more%20information."
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Book a session with Danithegrapher on WhatsApp (opens in a new tab)">
+          Book a Session
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="bar"></div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE CATALOGUE (rendered by JS) ============ -->
+  <div id="catalogue"></div>
+
+  <!-- ============ ADDITIONAL SERVICES ============ -->
+  <section class="section" id="additional-services">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">Section F</p>
+        <h2 class="section-title">Additional Services &amp; Charges</h2>
+        <p class="section-sub">
+          Everything outside the standard packages, clearly priced. Anything requiring a custom
+          scope is quoted separately so there are no surprises.
+        </p>
+      </header>
+
+      <ul class="add-grid">
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Additional outfit during photoshoot</p>
+            <p class="add-value">₦10,000</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Additional edited photo</p>
+            <p class="add-value">From ₦2,000</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m23 7-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Additional short-form video</p>
+            <p class="add-value">From ₦10,000</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Extra revisions beyond agreed scope</p>
+            <p class="add-value">Quoted separately</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Urgent delivery</p>
+            <p class="add-value">Additional charge based on deadline</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17h4V5H2v12h3"/><path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5v8h1"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Transportation and logistics</p>
+            <p class="add-value">Separate where applicable</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V7z"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Makeup, wardrobe, studio and location costs</p>
+            <p class="add-value">Client responsibility unless agreed</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Raw photos and unedited footage</p>
+            <p class="add-value">Available for an additional agreed fee</p>
+          </div>
+        </li>
+
+        <li class="add-item reveal">
+          <span class="add-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"/></svg>
+          </span>
+          <div class="add-body">
+            <p class="add-name">Advanced motion graphics and complex VFX</p>
+            <p class="add-value">Quoted separately</p>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ BEFORE YOU BOOK ============ -->
+  <section class="section" id="booking">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">Booking Information</p>
+        <h2 class="section-title">Before You Book</h2>
+        <p class="section-sub">
+          Clear terms, stated upfront. Please read through these before confirming a session
+          so that expectations are aligned from the very beginning.
+        </p>
+      </header>
+
+      <ol class="terms-grid">
+        <li class="term reveal"><span class="term-num" aria-hidden="true">01</span><p class="term-text">A 50% deposit is required to secure every booking.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">02</span><p class="term-text">The balance must be paid before final delivery.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">03</span><p class="term-text">Prices are introductory starting rates and may vary depending on project requirements.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">04</span><p class="term-text">Transportation and logistics are charged separately.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">05</span><p class="term-text">Makeup, outfits, studio and location expenses are not included.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">06</span><p class="term-text">Raw photos and unedited footage are not included unless agreed.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">07</span><p class="term-text">Additional revisions beyond the agreed scope may attract extra charges.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">08</span><p class="term-text">Urgent or express delivery may attract additional charges.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">09</span><p class="term-text">Clients should communicate their expectations before production.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">10</span><p class="term-text">Deliverables and timelines will be agreed upon before production.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">11</span><p class="term-text">A booking is confirmed once the deposit has been received.</p></li>
+        <li class="term reveal"><span class="term-num" aria-hidden="true">12</span><p class="term-text">Monthly packages are subject to an agreed production schedule.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <header class="section-head center reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2 class="section-title">Let's Create Something Exceptional.</h2>
+        <p class="section-sub">
+          Have a project in mind? Ready to bring your vision to life? Let's talk about it.
+        </p>
+      </header>
+
+      <h3 class="eyebrow reveal" style="text-align:center;margin-bottom:22px">My Contact Details</h3>
+
+      <div class="contact-grid">
+
+        <a class="social-card reveal"
+           href="https://wa.me/2348023354870?text=Hello%20Danithegrapher!%20I%20visited%20your%20website%20and%20I%27m%20interested%20in%20booking%20one%20of%20your%20services.%20Kindly%20share%20more%20information."
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Chat with Danithegrapher on WhatsApp — 08023354870 (opens in a new tab)">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </span>
+          <span class="social-name">WhatsApp</span>
+          <span class="social-handle">08023354870</span>
+          <span class="social-cta">Chat Now →</span>
+        </a>
+
+        <a class="social-card reveal"
+           href="https://www.instagram.com/Dani_thegrapher/"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Danithegrapher on Instagram, @Dani_thegrapher (opens in a new tab)">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </span>
+          <span class="social-name">Instagram</span>
+          <span class="social-handle">@Dani_thegrapher</span>
+          <span class="social-cta">View Profile →</span>
+        </a>
+
+        <a class="social-card reveal"
+           href="https://www.tiktok.com/@medicographer"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="View Danithegrapher on TikTok, @medicographer (opens in a new tab)">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          </span>
+          <span class="social-name">TikTok</span>
+          <span class="social-handle">@medicographer</span>
+          <span class="social-cta">View Profile →</span>
+        </a>
+
+      </div>
+
+      <div class="contact-cta reveal">
+        <a class="btn btn-gold btn-lg"
+           href="https://wa.me/2348023354870?text=Hello%20Danithegrapher!%20I%20visited%20your%20website%20and%20I%27m%20interested%20in%20booking%20one%20of%20your%20services.%20Kindly%20share%20more%20information."
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Book a session on WhatsApp — opens a chat with Danithegrapher">
+          Book a Session on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand gold-text">DANITHEGRAPHER</p>
+    <p class="footer-tag">Capture • Create • Edit • Elevate</p>
+
+    <div class="footer-links">
+      <a class="footer-link"
+         href="https://wa.me/2348023354870?text=Hello%20Danithegrapher!%20I%20visited%20your%20website%20and%20I%27m%20interested%20in%20booking%20one%20of%20your%20services.%20Kindly%20share%20more%20information."
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Contact Danithegrapher on WhatsApp (opens in a new tab)">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+
+      <a class="footer-link"
+         href="https://www.instagram.com/Dani_thegrapher/"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Danithegrapher on Instagram (opens in a new tab)">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        Instagram
+      </a>
+
+      <a class="footer-link"
+         href="https://www.tiktok.com/@medicographer"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Danithegrapher on TikTok (opens in a new tab)">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        TikTok
+      </a>
+    </div>
+
+    <p class="footer-statement">
+      Creating visuals that communicate, connect and leave a lasting impression.
+    </p>
+
+    <div class="footer-divider" aria-hidden="true"></div>
+
+    <p class="footer-copy">© 2027 Danithegrapher. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING ACTIONS ============ -->
+<a class="fab fab-wa"
+   href="https://wa.me/2348023354870?text=Hello%20Danithegrapher!%20I%20visited%20your%20website%20and%20I%27m%20interested%20in%20booking%20one%20of%20your%20services.%20Kindly%20share%20more%20information."
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Chat with Danithegrapher on WhatsApp (opens in a new tab)">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<button class="fab fab-top" id="backTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =========================================================
+     CONFIG
+     ========================================================= */
+  var WA_NUMBER = '2348023354870';
+
+  function waLink(message) {
+    return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
+  }
+
+  /* =========================================================
+     SERVICE CATALOGUE DATA
+     ========================================================= */
+  var CATALOGUE = [
+    {
+      id: 'photography',
+      eyebrow: 'Section A',
+      title: 'Mobile Photography',
+      sub: 'Editorial-quality mobile photography built on strong composition, deliberate direction and professional finishing.',
+      items: [
+        {
+          name: 'One Outfit Session',
+          price: '₦15,000',
+          desc: 'A focused mobile photoshoot built around a single look, with full posing direction and a clean set of edited images.',
+          items: [
+            'One outfit session',
+            'Mobile photoshoot',
+            'Posing and creative direction',
+            'Multiple angles and compositions',
+            '5 professionally edited photos',
+            'Colour correction',
+            'High-resolution digital delivery'
+          ]
+        },
+        {
+          name: 'Two Outfit Session',
+          price: '₦25,000',
+          desc: 'Two looks, one cohesive shoot. More variety, more angles and a larger final gallery.',
+          items: [
+            'Two outfit changes',
+            'Posing and direction',
+            'Multiple angles',
+            '10 edited photos',
+            'Colour grading',
+            'Basic skin retouching',
+            'High-resolution delivery'
+          ]
+        },
+        {
+          name: 'Three Outfit Session',
+          price: '₦35,000',
+          desc: 'A full creative session across three looks with expanded compositions and a larger edited gallery.',
+          items: [
+            'Three outfit changes',
+            'Posing and direction',
+            'Creative compositions',
+            '15 edited photos',
+            'Colour grading and retouching',
+            'High-resolution delivery'
+          ]
+        },
+        {
+          name: 'Product Photography',
+          price: 'From ₦20,000',
+          desc: 'Clean, well-lit mobile product imagery that presents your product with clarity and intent.',
+          items: [
+            'Product arrangement',
+            'Mobile product photography',
+            'Detail and close-up shots',
+            'Creative angles',
+            'Colour correction',
+            '5 edited images'
+          ]
+        },
+        {
+          name: 'Event Photography',
+          price: 'From ₦35,000',
+          desc: 'Mobile coverage that captures the atmosphere, the people and the details that matter.',
+          items: [
+            'Mobile event coverage',
+            'Candid moments',
+            'Creative event photos',
+            'Important highlights and details',
+            'Selection and editing',
+            'Digital delivery'
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'videography',
+      eyebrow: 'Section B',
+      title: 'Mobile Videography',
+      sub: 'Cinematic mobile video production — from personal content to full commercial pieces, planned, shot and finished with intent.',
+      items: [
+        {
+          name: 'Personal Content Shoot',
+          price: '₦20,000',
+          desc: 'Short-form video built for personal branding and lifestyle storytelling.',
+          items: [
+            'Short-form video production',
+            'Personal branding and lifestyle shots',
+            'Mobile cinematography',
+            'Creative camera movements',
+            'Basic shot planning',
+            'One edited short-form video',
+            'Basic colour grading and music'
+          ]
+        },
+        {
+          name: 'Cinematic Content Shoot',
+          price: '₦30,000',
+          desc: 'A planned, cinematic short-form production with movement, grading and sound design.',
+          items: [
+            'Concept and shot planning',
+            'Mobile cinematography',
+            'Multiple angles',
+            'Cinematic camera movements',
+            'Professional editing',
+            'Cinematic colour grading',
+            'Sound effects and music',
+            'One finished video'
+          ]
+        },
+        {
+          name: 'Product / Brand Promotional Video',
+          price: 'From ₦45,000',
+          desc: 'A polished promotional piece designed to showcase a product or brand with clarity and intent.',
+          items: [
+            'Concept development',
+            'Product-focused cinematography',
+            'Product showcasing',
+            'Mobile video production',
+            'Creative shots',
+            'Editing and colour grading',
+            'Sound design and music synchronisation',
+            'One finished promotional video'
+          ]
+        },
+        {
+          name: 'Commercial Video Production',
+          price: 'From ₦70,000',
+          desc: 'A full commercial production from concept to final delivery, built around brand storytelling.',
+          items: [
+            'Concept development',
+            'Pre-production',
+            'Creative direction',
+            'Mobile video production',
+            'Multiple scenes and angles',
+            'Brand storytelling',
+            'Professional editing',
+            'Colour grading',
+            'Sound design and effects',
+            'Commercial-ready video'
+          ]
+        },
+        {
+          name: 'Event Videography',
+          price: 'From ₦45,000',
+          desc: 'An edited event highlight film that keeps the energy and the key moments intact.',
+          items: [
+            'Mobile event coverage',
+            'Important event moments',
+            'Cinematic shots',
+            'Behind-the-scenes footage',
+            'Editing',
+            'Music and sound',
+            'Event highlight video'
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'photo-editing',
+      eyebrow: 'Section C',
+      title: 'Photo Editing',
+      sub: 'Professional post-production for images — from clean correction to detailed, close-up-ready retouching.',
+      items: [
+        {
+          name: 'Basic Editing',
+          price: '₦2,000 per image',
+          desc: 'Clean correction and refinement for images that only need the essentials.',
+          items: [
+            'Exposure adjustment',
+            'Brightness and contrast',
+            'Colour correction',
+            'Basic enhancement and refinement'
+          ]
+        },
+        {
+          name: 'Professional Editing',
+          price: '₦3,000 per image',
+          desc: 'Graded, retouched and finished with a natural, professional look.',
+          items: [
+            'Colour grading',
+            'Basic skin retouching',
+            'Blemish removal',
+            'Exposure and colour enhancement',
+            'Natural finish'
+          ]
+        },
+        {
+          name: 'Advanced Retouching',
+          price: '₦5,000 per image',
+          desc: 'Detailed retouching and grading for images that need to hold up close.',
+          items: [
+            'Detailed skin retouching',
+            'Advanced colour grading',
+            'Background enhancement',
+            'Detailed refinement',
+            'Professional finish'
+          ]
+        },
+        {
+          name: 'Five-Image Package',
+          price: '₦10,000',
+          desc: 'Five images edited together with consistent colour and a unified finish.',
+          items: [
+            '5 edited images',
+            'Consistent colour grading',
+            'Basic retouching',
+            'Exposure and colour correction',
+            'High-resolution delivery'
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'video-editing',
+      eyebrow: 'Section D',
+      title: 'Video Editing',
+      sub: 'Editing that gives footage structure, rhythm and a professional finish — from clean cuts to cinematic storytelling.',
+      items: [
+        {
+          name: 'Basic Editing',
+          price: 'From ₦7,000',
+          desc: 'A clean, straightforward edit for footage that needs structure and polish.',
+          items: [
+            'Trimming and arranging clips',
+            'Clean cuts',
+            'Music',
+            'Basic transitions',
+            'Basic colour correction',
+            'Final export'
+          ]
+        },
+        {
+          name: 'Reel / Short-Form Editing',
+          price: 'From ₦10,000',
+          desc: 'Fast, engaging short-form edits designed for social platforms.',
+          items: [
+            'Up to 30 seconds',
+            'Creative cuts and transitions',
+            'Music synchronisation',
+            'Sound effects',
+            'Colour correction',
+            'Text where necessary',
+            'Social-media-ready delivery'
+          ]
+        },
+        {
+          name: 'Cinematic Editing',
+          price: 'From ₦18,000',
+          desc: 'A paced, graded cinematic edit with sound design and storytelling.',
+          items: [
+            'Up to 60 seconds',
+            'Cinematic colour grading',
+            'Transitions',
+            'Sound design',
+            'Music synchronisation',
+            'Storytelling and pacing',
+            'Professional finishing'
+          ]
+        },
+        {
+          name: 'Promotional Video Editing',
+          price: 'From ₦30,000',
+          desc: 'Editing built to sell — clear storytelling, strong grading and motion graphics where needed.',
+          items: [
+            'Clip arrangement',
+            'Storytelling',
+            'Advanced colour grading',
+            'Sound effects and design',
+            'Text and motion graphics where necessary',
+            'Final delivery'
+          ]
+        },
+        {
+          name: 'Event Highlight Editing',
+          price: 'From ₦30,000',
+          desc: 'Your event distilled into a highlight film with rhythm and atmosphere.',
+          items: [
+            'Footage selection',
+            'Clip arrangement',
+            'Music synchronisation',
+            'Cinematic colour grading',
+            'Effects and transitions',
+            'Event highlight video'
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'monthly-packages',
+      eyebrow: 'Section E',
+      title: 'Monthly Content Creation',
+      sub: 'Consistent, scheduled content production across the month — built for brands and creators who need a steady output.',
+      layout: 'grid-3',
+      featuredIndex: 1,
+      items: [
+        {
+          name: 'Starter Package',
+          price: '₦70,000 / month',
+          desc: 'A focused monthly package for creators and brands beginning a consistent content rhythm.',
+          items: [
+            '4 short-form videos',
+            '1 scheduled shoot session',
+            'Basic creative planning',
+            'Mobile videography',
+            'Editing and colour grading',
+            'Music and sound',
+            'Social-media-ready delivery'
+          ]
+        },
+        {
+          name: 'Growth Package',
+          price: '₦130,000 / month',
+          desc: 'A higher-volume monthly package with more shoot sessions and delivery spread across the month.',
+          items: [
+            '8 short-form videos',
+            '2 shoot sessions',
+            'Content planning',
+            'Mobile videography',
+            'Cinematic editing and grading',
+            'Sound design and effects',
+            'Delivery throughout the month'
+          ]
+        },
+        {
+          name: 'Premium Package',
+          price: '₦190,000 / month',
+          desc: 'The most complete monthly package — full creative direction, advanced finishing and a monthly review.',
+          items: [
+            '12 short-form videos',
+            '3 shoot sessions',
+            'Creative direction and planning',
+            'Mobile videography',
+            'Advanced editing',
+            'Cinematic colour grading',
+            'Sound design and effects',
+            'Product and brand content',
+            'Monthly review'
+          ]
+        }
+      ],
+      note: '<strong>Please note:</strong> Social media account management, captions, posting, advertising and community management are not included unless separately agreed.'
+    }
+  ];
+
+  /* =========================================================
+     RENDER
+     ========================================================= */
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function cardHTML(sectionId, service, index, featured) {
+    var uid = sectionId + '-' + index;
+    var detailsId = uid + '-details';
+    var message = 'Hello Danithegrapher! I visited your website and I\'m interested in booking the '
+      + service.name + ' service (' + service.price + '). Kindly share more information.';
+    var copyText = service.name + ' — ' + service.price;
+
+    var preview = service.items.slice(0, 3).map(function (t) {
+      return '<li class="chip">' + escapeHtml(t) + '</li>';
+    }).join('');
+
+    var extra = service.items.length > 3
+      ? '<li class="chip chip-more">+' + (service.items.length - 3) + ' more</li>'
+      : '';
+
+    var fullList = service.items.map(function (t) {
+      return '<li>' + escapeHtml(t) + '</li>';
+    }).join('');
+
+    return '' +
+      '<article class="card reveal' + (featured ? ' featured' : '') + '">' +
+        '<div class="card-top">' +
+          '<h3 class="card-title">' + escapeHtml(service.name) + '</h3>' +
+          '<button type="button" class="copy-btn" data-copy="' + escapeHtml(copyText) + '" ' +
+                  'aria-label="Copy price for ' + escapeHtml(service.name) + '" title="Copy price">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+                 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+              '<rect x="9" y="9" width="12" height="12" rx="2"/>' +
+              '<path d="M5 15V5a2 2 0 0 1 2-2h10"/>' +
+            '</svg>' +
+          '</button>' +
+        '</div>' +
+
+        '<p class="price gold-text">' + escapeHtml(service.price) + '</p>' +
+        '<p class="card-desc">' + escapeHtml(service.desc) + '</p>' +
+
+        '<ul class="chips" aria-label="Key deliverables">' + preview + extra + '</ul>' +
+
+        '<div class="details" id="' + detailsId + '">' +
+          '<div class="details-inner">' +
+            '<p class="details-label">What\'s included</p>' +
+            '<ul class="deliverables">' + fullList + '</ul>' +
+          '</div>' +
+        '</div>' +
+
+        '<div class="card-actions">' +
+          '<button type="button" class="btn btn-glass view-btn" aria-expanded="false" ' +
+                  'aria-controls="' + detailsId + '">View Details</button>' +
+          '<a class="btn btn-gold" href="' + waLink(message) + '" target="_blank" ' +
+             'rel="noopener noreferrer" aria-label="Book ' + escapeHtml(service.name) +
+             ' on WhatsApp — opens a new chat">Book This Service</a>' +
+        '</div>' +
+      '</article>';
+  }
+
+  function renderCatalogue() {
+    var host = document.getElementById('catalogue');
+    if (!host) return;
+
+    var html = CATALOGUE.map(function (section) {
+      var gridClass = section.layout === 'grid-3' ? 'grid grid-3' : 'grid';
+
+      var cards = section.items.map(function (service, i) {
+        var featured = (section.featuredIndex === i);
+        return cardHTML(section.id, service, i, featured);
+      }).join('');
+
+      var note = section.note
+        ? '<p class="section-note reveal">' + section.note + '</p>'
+        : '';
+
+      return '' +
+        '<section class="section" id="' + section.id + '">' +
+          '<div class="wrap">' +
+            '<header class="section-head reveal">' +
+              '<p class="eyebrow">' + escapeHtml(section.eyebrow) + '</p>' +
+              '<h2 class="section-title">' + escapeHtml(section.title) + '</h2>' +
+              '<p class="section-sub">' + escapeHtml(section.sub) + '</p>' +
+            '</header>' +
+            '<div class="' + gridClass + '">' + cards + '</div>' +
+            note +
+          '</div>' +
+        '</section>';
+    }).join('');
+
+    host.innerHTML = html;
+  }
+
+  /* =========================================================
+     TOAST
+     ========================================================= */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(message) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2400);
+  }
+
+  /* =========================================================
+     CLIPBOARD
+     ========================================================= */
+  function copyText(text) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied: ' + text);
+      } catch (err) {
+        showToast('Unable to copy — please copy manually.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text)
+        .then(function () { showToast('Copied: ' + text); })
+        .catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* =========================================================
+     DETAILS TOGGLE
+     ========================================================= */
+  var openDetails = [];
+
+  function toggleDetails(button) {
+    var id = button.getAttribute('aria-controls');
+    var panel = document.getElementById(id);
+    if (!panel) return;
+
+    var isOpen = panel.classList.contains('open');
+
+    if (isOpen) {
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+      // force reflow so the transition from a pixel value runs
+      void panel.offsetHeight;
+      panel.style.maxHeight = '0px';
+      panel.classList.remove('open');
+      button.setAttribute('aria-expanded', 'false');
+      button.textContent = 'View Details';
+
+      var idx = openDetails.indexOf(panel);
+      if (idx > -1) openDetails.splice(idx, 1);
+    } else {
+      panel.classList.add('open');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+      button.setAttribute('aria-expanded', 'true');
+      button.textContent = 'Hide Details';
+      openDetails.push(panel);
+    }
+  }
+
+  // Keep open panels correctly sized on resize
+  var resizeTimer = null;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(function () {
+      openDetails.forEach(function (panel) {
+        if (panel.classList.contains('open')) {
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        }
+      });
+    }, 150);
+  });
+
+  /* =========================================================
+     GLOBAL CLICK DELEGATION
+     ========================================================= */
+  document.addEventListener('click', function (event) {
+    var viewBtn = event.target.closest ? event.target.closest('.view-btn') : null;
+    if (viewBtn) {
+      toggleDetails(viewBtn);
+      return;
+    }
+
+    var copyBtn = event.target.closest ? event.target.closest('.copy-btn') : null;
+    if (copyBtn) {
+      copyText(copyBtn.getAttribute('data-copy') || '');
+      return;
+    }
+  });
+
+  /* =========================================================
+     MOBILE NAVIGATION
+     ========================================================= */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+
+  function closeMenu() {
+    if (!navLinks || !navToggle) return;
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Open navigation menu');
+  }
+
+  function openMenu() {
+    if (!navLinks || !navToggle) return;
+    navLinks.classList.add('open');
+    navToggle.setAttribute('aria-expanded', 'true');
+    navToggle.setAttribute('aria-label', 'Close navigation menu');
+  }
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', function () {
+      if (navLinks.classList.contains('open')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    navLinks.addEventListener('click', function (event) {
+      var link = event.target.closest ? event.target.closest('.nav-link') : null;
+      if (link) closeMenu();
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeMenu();
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!navLinks.classList.contains('open')) return;
+      var inside = navLinks.contains(event.target) || navToggle.contains(event.target);
+      if (!inside) closeMenu();
+    });
+  }
+
+  /* =========================================================
+     SCROLL REVEAL
+     ========================================================= */
+  var revealObserver = null;
+
+  function initReveal() {
+    var elements = document.querySelectorAll('.reveal');
+
+    if (!('IntersectionObserver' in window)) {
+      elements.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+
+    revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry, i) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var delay = Math.min(i, 6) * 80;
+        window.setTimeout(function () { el.classList.add('in'); }, delay);
+        revealObserver.unobserve(el);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+
+    elements.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* =========================================================
+     ACTIVE NAV LINK ON SCROLL
+     ========================================================= */
+  function initActiveNav() {
+    var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+    var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+
+    if (!sections.length || !links.length) return;
+
+    function setActive(id) {
+      links.forEach(function (link) {
+        var href = link.getAttribute('href') || '';
+        if (href === '#' + id) {
+          link.classList.add('active');
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.classList.remove('active');
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    if (!('IntersectionObserver' in window)) {
+      setActive('home');
+      return;
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) setActive(entry.target.id);
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+
+    sections.forEach(function (s) { observer.observe(s); });
+    setActive('home');
+  }
+
+  /* =========================================================
+     BACK TO TOP
+     ========================================================= */
+  function initBackToTop() {
+    var btn = document.getElementById('backTop');
+    if (!btn) return;
+
+    function onScroll() {
+      if (window.scrollY > 620) {
+        btn.classList.add('show');
+      } else {
+        btn.classList.remove('show');
+      }
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    btn.addEventListener('click', function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  }
+
+  /* =========================================================
+     BOOT
+     ========================================================= */
+  function init() {
+    renderCatalogue();
+    initReveal();
+    initActiveNav();
+    initBackToTop();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+</script>
+
+</body>
+</html>
